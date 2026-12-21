@@ -1,0 +1,100 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-serein-cream: #faf6f2;
+  --color-serein-surface: #fffdfb;
+  --color-serein-blush: #f6e9e5;
+  --color-serein-peach: #f4cfc8;
+  --color-serein-rose: #c98c8e;
+  --color-serein-rose-dark: #a86d70;
+  --color-serein-border: #e8d8d4;
+  --color-serein-ink: #2a2220;
+  --color-serein-cocoa: #3a2e2b;
+  --color-serein-muted: #73645e;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-serein-cream);
+  color: var(--color-serein-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+}
+
+@keyframes product-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-card-enter {
+  opacity: 0;
+  animation: product-card-enter 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes candle-glow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes smoke-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) translateX(0) scaleX(0.95);
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) translateX(4px) scaleX(1.1);
+  }
+}
+
+.candle-glow {
+  animation: candle-glow 5s ease-in-out infinite;
+}
+
+.smoke-wisp {
+  animation: smoke-rise 4.2s ease-out infinite;
+}
+
+.smoke-wisp-delay {
+  animation: smoke-rise 4.2s ease-out 2.1s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card-enter {
+    opacity: 1;
+    animation: none;
+  }
+
+  .candle-glow,
+  .smoke-wisp,
+  .smoke-wisp-delay {
+    animation: none;
+  }
+}
