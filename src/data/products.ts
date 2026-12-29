@@ -1,0 +1,61 @@
+import type { Product } from '../types/Product';
+
+export const products: Omit<Product, 'variantId'>[] = [
+  {
+    id: 1,
+    name: 'Serein Sandalwood Soy Wax Jar Candle',
+    code: 'SRC101',
+    price: 499,
+    image: '/products/sandalwood-jar-candle.jpg',
+    category: 'Jar Candles',
+  },
+  {
+    id: 2,
+    name: 'Serein Daisy Handcrafted Soy Candle',
+    code: 'SRC102',
+    price: 199,
+    image: '/products/daisy-candles-poster.jpg',
+    category: 'Floral Candles',
+    imageFit: 'contain',
+  },
+  {
+    id: 3,
+    name: 'Serein Pink Peony Wax Flower Card',
+    code: 'SRC103',
+    price: 149,
+    image: '/products/peony-wax-flower-card.jpg',
+    category: 'Floral Candles',
+  },
+  {
+    id: 4,
+    name: 'Serein Daisy Scented Candle Gift Pack',
+    code: 'SRC104',
+    price: 179,
+    image: '/products/daisy-gift-pack-candle.jpg',
+    category: 'Floral Candles',
+  },
+  {
+    id: 5,
+    name: 'Pastel Daisy Lavender Wax Melts',
+    code: 'SRC105',
+    price: 249,
+    image: '/products/lavender-daisy-wax-melts.jpg',
+    category: 'Wax Melts',
+  },
+  {
+    id: 6,
+    name: 'The Velvet Ritual Amber Jar Candle',
+    code: 'SRC106',
+    price: 549,
+    image: '/products/velvet-ritual-amber-candle.jpg',
+    category: 'Jar Candles',
+  },
+  {
+    id: 7,
+    name: 'Daisy Topped Glass Jar Candles (Set of 3)',
+    code: 'SRC107',
+    price: 699,
+    image: '/products/daisy-glass-jar-candles.jpg',
+    category: 'Jar Candles',
+  },
+];

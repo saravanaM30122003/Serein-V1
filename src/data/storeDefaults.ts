@@ -1,0 +1,2 @@
+export const FREE_GIFT_WRAP_THRESHOLD = 999;
+export const STANDARD_SHIPPING_FEE = 79;
