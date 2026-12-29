@@ -1,5 +1,6 @@
 # Serein frontend — Netlify build, API proxy to Render backend, SPA fallback
 [build]
+  environment = { SECRETS_SCAN_OMIT_KEYS = "VITE_API_BASE_URL" }
   command = "npm run build"
   publish = "dist"
 
