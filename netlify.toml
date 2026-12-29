@@ -1,3 +1,4 @@
+# Serein frontend — Netlify build, API proxy to Render backend, SPA fallback
 [build]
   command = "npm run build"
   publish = "dist"
